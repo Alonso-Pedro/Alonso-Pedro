@@ -6,7 +6,7 @@
 💡 Gosto de aprender coisas novas.  
 💻 Trabalho com HTML, CSS, JavaScript e React no front-end, e Node.js e Java no back-end.    
 🌱 Sempre estudando e buscando aprender ainda mais.   
-🌎 Inglês intermediário / avançado.   
+🌎 Inglês intermediário.   
 
 <p align="center">
   <img src="./img/mimikyu.gif" width="90">
